@@ -1,0 +1,45 @@
+== Task 1: Table Booking and Online Delivery ==
+Table booking: 12.1%  |  Online delivery: 25.7%
+Avg rating by table booking:
+Has Table booking
+False    2.559
+True     3.442
+% with online delivery by price range:
+Price range
+1    15.8
+2    41.3
+3    29.2
+4     9.0
+
+== Task 2: Price Range Analysis ==
+Most common price range: 1 (4444 restaurants)
+Price range
+1    4444
+2    3113
+3    1408
+4     586
+Avg rating and most common rating colour by price range:
+             avg_rating   color
+Price range                    
+1                 2.000  Orange
+2                 2.941  Orange
+3                 3.683  Yellow
+4                 3.818  Yellow
+Highest average rating: price range 4 -> colour 'Yellow'
+
+== Task 3: Feature Engineering ==
+       Name Length  Address Length  Has Table Booking  Has Online Delivery  Num Cuisines
+count      9551.00         9551.00            9551.00              9551.00       9551.00
+mean         15.16           53.54               0.12                 0.26          2.06
+std           6.86           17.12               0.33                 0.44          1.09
+min           2.00           13.00               0.00                 0.00          0.00
+25%          10.00           41.00               0.00                 0.00          1.00
+50%          14.00           52.00               0.00                 0.00          2.00
+75%          19.00           64.00               0.00                 1.00          3.00
+max          54.00          132.00               1.00                 1.00          8.00
+Correlation with rating:
+Name Length           -0.035
+Address Length         0.002
+Has Table Booking      0.190
+Has Online Delivery    0.226
+Num Cuisines           0.248

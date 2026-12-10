@@ -1,0 +1,44 @@
+== Task 1: Predictive Modeling ==
+            Model    R2  RMSE   MAE
+Linear Regression 0.332 1.233 1.028
+    Decision Tree 0.950 0.338 0.222
+    Random Forest 0.962 0.293 0.192
+Top Random Forest feature importances:
+Votes                   0.943
+City                    0.015
+Longitude               0.007
+Latitude                0.007
+Address Length          0.006
+Average Cost for two    0.005
+Name Length             0.005
+cuisine_Chinese         0.002
+
+== Task 2: Customer Preference Analysis ==
+Most popular cuisines by votes:
+              restaurants   votes  avg_rating
+Cuisine                                      
+North Indian         3960  595981        2.51
+Chinese              2735  364351        2.62
+Italian               764  329265        3.56
+Continental           736  288255        3.52
+Fast Food            1986  184058        2.56
+American              390  183117        3.66
+Cafe                  703  177568        3.32
+Mughlai               995  151946        2.61
+Desserts              653  105889        2.98
+Asian                 233  104303        3.82
+Highest rated cuisines (>=30 restaurants):
+               restaurants   votes  avg_rating
+Cuisine                                       
+Sandwich                53   23500        4.07
+Steak                   62   25677        3.99
+Sushi                   75   20582        3.97
+Breakfast               41   16097        3.97
+Mediterranean          112   80538        3.95
+Bar Food                39   15684        3.93
+Indian                  70   22396        3.92
+European               148  103309        3.91
+BBQ                     33    9647        3.90
+Seafood                174   74254        3.86
+
+== Task 3: Data Visualization ==

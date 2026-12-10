@@ -1,0 +1,116 @@
+== Task 1: Data Exploration and Preprocessing ==
+Rows: 9551, Columns: 21
+Missing values per column:
+Cuisines    9
+After handling: missing Cuisines filled with 'Unknown' -> 0 missing remain
+Data types after conversion (Yes/No -> bool):
+Restaurant ID             int64
+Restaurant Name             str
+Country Code              int64
+City                        str
+Address                     str
+Locality                    str
+Locality Verbose            str
+Longitude               float64
+Latitude                float64
+Cuisines                    str
+Average Cost for two      int64
+Currency                    str
+Has Table booking          bool
+Has Online delivery        bool
+Is delivering now          bool
+Switch to order menu       bool
+Price range               int64
+Aggregate rating        float64
+Rating color                str
+Rating text                 str
+Votes                     int64
+
+Aggregate rating distribution:
+count    9551.000000
+mean        2.666370
+std         1.516378
+min         0.000000
+25%         2.500000
+50%         3.200000
+75%         3.700000
+max         4.900000
+Restaurants with rating 0 (unrated): 2148
+Rating text classes:
+Rating text
+Average      3737
+Not rated    2148
+Good         2100
+Very Good    1079
+Excellent     301
+Poor          186
+Imbalance: largest class is 39.1% of data (Average)
+
+== Task 2: Descriptive Analysis ==
+                       count     mean       std     min     25%     50%     75%        max  median
+Longitude             9551.0    64.13     41.47 -157.95   77.08   77.19   77.28     174.83   77.19
+Latitude              9551.0    25.85     11.01  -41.33   28.48   28.57   28.64      55.98   28.57
+Average Cost for two  9551.0  1199.21  16121.18    0.00  250.00  400.00  700.00  800000.00  400.00
+Price range           9551.0     1.80      0.91    1.00    1.00    2.00    2.00       4.00    2.00
+Aggregate rating      9551.0     2.67      1.52    0.00    2.50    3.20    3.70       4.90    3.20
+Votes                 9551.0   156.91    430.17    0.00    5.00   31.00  131.00   10934.00   31.00
+
+Top country codes:
+Country Code
+1      8652
+216     434
+215      80
+30       60
+214      60
+189      60
+148      40
+208      34
+14       24
+162      22
+
+Top 10 cities:
+City
+New Delhi       5473
+Gurgaon         1118
+Noida           1080
+Faridabad        251
+Ghaziabad         25
+Ahmedabad         21
+Amritsar          21
+Bhubaneshwar      21
+Guwahati          21
+Lucknow           21
+
+Top 10 cuisines:
+Cuisine
+North Indian    3960
+Chinese         2735
+Fast Food       1986
+Mughlai          995
+Italian          764
+Bakery           745
+Continental      736
+Cafe             703
+Desserts         653
+South Indian     636
+
+== Task 3: Geospatial Analysis ==
+Rows with valid coordinates: 9052 of 9551
+Avg rating by city (>=20 restaurants), lowest 5 / highest 5:
+                   n   avg
+City                      
+Faridabad        251  1.87
+Noida           1080  2.04
+New Delhi       5473  2.44
+Gurgaon         1118  2.65
+Ghaziabad         25  2.85
+Bangalore         20  4.38
+Tampa Bay         20  4.41
+Rest of Hawaii    20  4.41
+Orlando           20  4.47
+London            20  4.54
+Correlation of coordinates with rating (rated only):
+Longitude          -0.299
+Latitude           -0.189
+Aggregate rating    1.000
+Conclusion: raw lat/long correlate only weakly with rating; location matters through city/country, not coordinates linearly.
